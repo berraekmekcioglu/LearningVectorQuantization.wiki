@@ -18,8 +18,7 @@ X18-X23: Amount of previous payment (NT dollar). X18 = amount paid in September,
 
 
 SECOND PART – THE SOURCE CODE
-	Learning Vector Quantization is used for the classification of the dataset. At first two different vector is chosen for creating the weight matrix then with train data, weight matrix is getting updated. Learning rate is getting reduced every iteration. When all the iterations are done we have two vectors (weight matrix). The test data gets classified by using weight matrix. The source code’s screenshot is below:
- 
+	Learning Vector Quantization is used for the classification of the dataset. At first two different vector is chosen for creating the weight matrix then with train data, weight matrix is getting updated. Learning rate is getting reduced every iteration. When all the iterations are done we have two vectors (weight matrix). The test data gets classified by using weight matrix.
  
  
 THIRD PART – PERFORMANCE MEASURES
